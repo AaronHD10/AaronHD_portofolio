@@ -6,7 +6,7 @@ const projects = [
     description:
       "Offline desktop rehabilitation platform that virtualizes standardized upper-limb clinical assessments—Box and Block Test, Nine-Hole Peg Test, and JTHFT Stacking Checkers—while capturing 100 Hz 3D hand kinematics and joint angles for clinical usability trials at INSN San Borja and ARIE.",
     tags: ["Unity", "C#", "Python", "MediaPipe", "OpenCV", "Biomechanics"],
-    youtubeId: "",
+    youtubeId: "pZEXpAL33ls",
   },
   {
     title: "REMOTFIN",
